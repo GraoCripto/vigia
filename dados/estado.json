@@ -5,7 +5,7 @@
   "/ao-vivo": "65e753a508b802e2d59b9fa9c8df09280806fa650870f8791c2e66dd4b0aa114",
   "/apelido": "87319b719a39c73f9948e52708a2019e7baed77c672674f8aab8aa7426b43b42",
   "/blocos": "5d7f915755538a0d0362e28f6066a5fa9f44b849869c7f5c886f4dcb9a766c93",
-  "/capsula": "0a923be55e6f99482a250f149513c5dfb42e7bd51967e4a68484801e9a2c3743",
+  "/capsula": "db8c2e48c979156cb256b8b18dab7d1aedeb97cec25a0c9ec9560395e4d5e29f",
   "/carteira": "7407bc44f15f788e497fa584968abc29274c10ceeb73cc70cdf4b9e562e81534",
   "/como-funciona": "02a30de8cd212e5ff4962e32dd99814c5aee6a78d186683dd46bb50ca847c48c",
   "/comunidade": "cdca4c560d378da7b0ec728d77fe17a7bb791a9964cd5197c0726b7daca0d945",
@@ -17,7 +17,7 @@
   "/en/ao-vivo": "62b01f2bad9f8a6e4db244e86cd8e37f743e55901ce041196fa35c59b93aa86f",
   "/en/apelido": "1bc075abbab8592819988da50c8de2e6c382dfbe731354422275d67e440bf387",
   "/en/blocos": "ccece7779ca7610b6d0502a77c27d2c9eec09a10eff7ef47e72d55a310cd96db",
-  "/en/capsula": "e993a2f4e07bb2b84094976606d494b48635d263228d74d469786c514587916a",
+  "/en/capsula": "d7ba53e8bdfc55fb515d24f25b644cef2fc9677bfc4866cacacca9f2621c33d3",
   "/en/carteira": "89edb7a83555b1950d137f554d24acdccd5f24c6155780f987d96086d9d3d8b3",
   "/en/como-funciona": "50eaa9d911b1aa13d26f583c87bfb771f575332a77357dc15b1d112116ef9fda",
   "/en/comunidade": "28d01b852ec0f4774e41b08fc229f9ed2ea39cd7ae03d8e21bb36787caeda703",
@@ -35,13 +35,13 @@
   "/en/trocar": "5f03ceab9c406e40326bab64d61ceb1ebbad9a82751fd4e2cf26e34114eb0c66",
   "/favicon.svg": "89d42fe2bfc69d11f722bcae21cfbea012eb7a7f82545f868d17478fc28dc571",
   "/fazenda": "e62bb67f8a2671b97c2f5c2ea18e231e797ba69f161796b4088a6875402c7ec9",
-  "/grao.css": "5d56120c7694fa9150a310f7474cb74429a27bcfbb295219c7e329d8ced4d0f3",
+  "/grao.css": "60d22004688b4c5f73edd08c23320e14e738682de59a6d7b40d60b702dcc6947",
   "/js/base.js": "0f667b729e9c05aa5e8f77e3f9cc2d08910c967d93b0ed53bae70dc91c0e9552",
   "/js/coordenador.js": "ddadfbe089326effcdf96d56c833c2f20c16c27d69e6370c63f8120a6f242825",
   "/js/pagina-ao-vivo.js": "a155c27e07fed89d1aa471b25d550328bf78dc48e915c9f6b66b0e6dfa26f72d",
   "/js/pagina-apelido.js": "7a01bf980ec1d23c3fe6ddf2d52e5c20f7dd88a8c52ffc663ede06de0d1ad33a",
   "/js/pagina-blocos.js": "b17eb43962e6cac00b85b9df71fd449e38df4b15aa22a15d994114822fd535c6",
-  "/js/pagina-capsula.js": "8beb89e1db516d1c84c0f3088e62e496a7e036af47d2adfeed49a2dfed357799",
+  "/js/pagina-capsula.js": "d409ed7caef2c0d843c3fffcd21f5e24fe1fb5b5b44971a872514d35782084d5",
   "/js/pagina-carteira.js": "3365e658b02feb1f34c7da7e907389d4e58654451d0a3b6f32bf55b0b4613768",
   "/js/pagina-como-funciona.js": "1032623c33a74aa76d41bd71cc8314cf877d46b536a50300fcc35550209176ac",
   "/js/pagina-comunidade.js": "b3bc2b5fc578dba31631537b80b4ae5b993fa010b286e69440c0605a8757cd2a",
@@ -74,7 +74,6 @@
  },
  "ultimaFila": 369,
  "vistos": {
-  "360:0xa909ed8ff85a4008e4b5f26e9f837f58d54803de8f76234622d69e650ab24dd5": 1798311109,
   "361:0xd31b4bc79fcc095908835049384b1f2c5d1e2e4c32f069c6bf3fabee5ba8ae6b": 1798311109,
   "362:0xf09bc1345addc48322d5f2216d0ec88318457333beba050f9060432342e56952": 1798311109,
   "363:0x1fd0b444b77a58408b0ae18ad0d3e6f9c123625b3071d6a364f08b1e3f0068a0": 1798311110,
@@ -90,8 +89,8 @@
   "servidor": 0,
   "site": 0
  },
- "blocos": 28743,
- "blocosEm": 1798315474,
+ "blocos": 28778,
+ "blocosEm": 1798317597,
  "ultimaProposta": 1798315229,
  "completa": {
   "em": 1798311578,
@@ -101,5 +100,5 @@
  },
  "completaFalhas": 0,
  "sinalEm": 1798311578,
- "em": 1798315529
+ "em": 1798317656
 }
