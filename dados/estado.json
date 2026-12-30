@@ -74,7 +74,6 @@
  },
  "ultimaFila": 467,
  "vistos": {
-  "458:0xf8b91384ea4c6f03d3c2a76eac676fb7067ca8de2797d44d3fec39671a391a61": 1798639182,
   "459:0xf2df7c226a4d652f42f92d349abdfd522008b5acd406bda2d636a9b3d81d367c": 1798642459,
   "460:0x50d67117205c2b88eec8ea740394e0f73c5728faeebf9f4f56432a0e81e2ba79": 1798645891,
   "461:0xaeece72312f9bbfb1a618f9c8800487a89015f2c66c2ed6b5bd262c21da17ee7": 1798648349,
@@ -90,8 +89,8 @@
   "servidor": 0,
   "site": 0
  },
- "blocos": 34635,
- "blocosEm": 1798669022,
+ "blocos": 34676,
+ "blocosEm": 1798671445,
  "ultimaProposta": 1798668036,
  "completa": {
   "em": 1798669117,
@@ -101,5 +100,5 @@
  },
  "completaFalhas": 0,
  "sinalEm": 1798311578,
- "em": 1798669117
+ "em": 1798671449
 }
