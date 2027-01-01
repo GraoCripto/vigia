@@ -92,8 +92,8 @@
   "servidor": 0,
   "site": 0
  },
- "blocos": 37520,
- "blocosEm": 1798842083,
+ "blocos": 37556,
+ "blocosEm": 1798844256,
  "ultimaProposta": 1798840854,
  "completa": {
   "em": 1798842182,
@@ -103,5 +103,5 @@
  },
  "completaFalhas": 0,
  "sinalEm": 1798311578,
- "em": 1798842182
+ "em": 1798844261
 }
