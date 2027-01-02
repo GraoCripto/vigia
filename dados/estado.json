@@ -75,7 +75,7 @@
   "/transparencia": "1eaaabb6a7ef856b1b463250f632dc3af28716e7714c466daa45cdd1c413f214",
   "/trocar": "6325c07e6c09bf01d9923617b60d69c2294508933dbf7ae22a3aaf0fe4240d35"
  },
- "ultimaFila": 533,
+ "ultimaFila": 534,
  "vistos": {
   "525:0x4b918d0bcc157211b72f33c2ff5a8088515777494c12c508b1906c3e4a49154b": 1798878039,
   "526:0xfd66ee1432d50dde9e290be3b20bf3af998368aebf262158cfebcb3c16964deb": 1798880691,
@@ -85,16 +85,17 @@
   "530:0x92cd17ffbf84ba12c46292437ab01f5a5c137ab38291303df9996fddfa96520e": 1798895604,
   "531:0x4c37dcedf1132c4475f7d221aa60d7cb451c18c64b37a9847d86bd7c4d5036e3": 1798900657,
   "532:0x0aa0437c1ae61aabc50fcbd98db8b910e4e26990cbdfde9bbfb5abd3dd5cacb3": 1798903137,
-  "533:0x0c1f462fa3a0bfdc70230d882a8e664efcc684de154e8960b06d2a3a61a5b1fe": 1798907927
+  "533:0x0c1f462fa3a0bfdc70230d882a8e664efcc684de154e8960b06d2a3a61a5b1fe": 1798907927,
+  "534:0x4d74847b43b2709bb66077c6ea920cdc9204e345ef2fb6d6390c08aaafeb3e4e": 1798910274
  },
  "falhas": {
   "contrato": 0,
   "servidor": 0,
   "site": 0
  },
- "blocos": 38615,
- "blocosEm": 1798907927,
- "ultimaProposta": 1798905642,
+ "blocos": 38654,
+ "blocosEm": 1798910274,
+ "ultimaProposta": 1798909240,
  "completa": {
   "em": 1798900746,
   "ok": true,
@@ -103,5 +104,5 @@
  },
  "completaFalhas": 0,
  "sinalEm": 1798311578,
- "em": 1798907931
+ "em": 1798910280
 }
